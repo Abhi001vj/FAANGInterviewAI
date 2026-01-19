@@ -1,0 +1,5 @@
+{
+  "name": "System Design Sensei",
+  "description": "A split-screen technical interview simulator. Practice coding and system design with an AI that sees your whiteboard and reads your code.",
+  "requestFramePermissions": []
+}
